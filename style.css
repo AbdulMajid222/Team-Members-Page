@@ -1,0 +1,269 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'poppnies' sans-serif;
+}
+#nav{
+ z-index: 1000px;
+    position: sticky; top: 2px;
+    /* position: fixed; */
+    box-shadow: 0px 0px 15px 2px rgb(252, 250, 250);
+    transition: all 0.4s;
+
+}
+#Brand{
+    font-size: 48px;
+}
+.nav-item{
+    margin-left: 50px;
+    font-size: 22px;
+    gap: 24px;
+     
+}
+
+
+.introduction{
+    justify-content: center;
+    /* align-items: center; */
+     height: 90vh;
+    width: 100%;
+    background-color: rgb(241, 236, 247);
+    display: flex;
+    
+    
+    
+}
+
+.t-image{
+    height: 650px;
+    width: 650px;
+    margin-left: 240px;
+    border-radius: 10%;
+    margin-right: 15px;
+    margin-top: 10px;
+
+}
+
+.content{
+    align-items: center;
+    justify-content: center;
+   display: column;
+   margin-top: 200px;
+   margin-left: 60px;
+}
+.tittle{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.introhead{
+    font-size: 48px;
+    color: rgb(2, 2, 2);
+    
+    /* margin-bottom: 300px; */
+}
+.intropara{
+    font-size: 20px;
+    color: rgb(19, 18, 18);
+}
+.teammembers{
+    background-color: rgb(236, 202, 202);
+    height: 140vw;
+    
+}
+.wrapper{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.content-box{
+    justify-content: center;
+    width: 1000px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 60px;
+}
+h2{
+    font-size: 28px;
+}
+#hoomhead{
+    font-size: 24px;
+}
+#teamh{
+    font-size: 24px;
+}
+.teamh{
+    font-size: 40px;
+    font-weight: 300px;
+    margin-top: 25px;
+}
+
+.card{
+    height: 415px;
+    width: 302px;
+    display: flex;
+    /* flex-wrap: wrap; */
+    background-color: darkgray;
+    color: white;
+    border-radius: 15px;
+    box-shadow: 0px 4px 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    flex-direction: column;
+    margin: 8px 14px;
+    gap: 16px;
+}
+.card:hover{
+    background-color: rgb(130, 136, 136);
+    color: white;
+    transition: all 0.5s;
+}
+.dev{
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+}
+.Developer{
+    text-decoration: solid black;
+}
+.fa-brands{
+    font-size: 38px;
+}
+
+/* footer section */
+
+
+.footer{
+    background: var(--footerBg);
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.footer-links{
+    display: grid;
+    grid-template-columns: repeat(4, 2fr);
+    gap: 12px 30px;
+    margin-bottom: 20px;
+}
+.footer-links a{
+    color:black;
+    text-decoration: underline;
+    font-size: 14px;
+}
+.Language-Select{
+    border: 1px solid #888;
+    border-radius: 4px;
+    margin: 20px 0px;
+    color: #fff;
+    background-color: #000;
+}
+.Country{
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+}
+.footer-p{
+      color: black;
+}
+ @media (max-width: 786px) {
+      .introduction {
+        flex-direction: column;
+         height: 105vh;
+    width: 100%;
+    /* margin-bottom: 132px; */
+      }
+     
+       .teammembers{
+        flex-direction: column;
+         background-color: rgb(236, 202, 202);
+    height: 560vw;
+    }
+    
+    .content-box{
+    justify-content: center;
+    flex-wrap: wrap;
+    display: flex;
+    width: 600px;
+    margin-top: 30px;
+    }
+    
+
+    .card{
+        height: 320px;
+        width: 286px;
+        display: flex;
+    }
+    h2{
+        font-size: 22px;
+
+    }
+    p{
+        font-size: 12px;
+    }
+    h3{
+        font-size: 24px;
+    }
+    .wrapper h1{
+    font-size: 1.5em;
+    text-align: center;
+    font-weight: 200px;
+    }
+    .btn:hover{
+    color: white;
+    background-color: rgb(15, 243, 26);
+    transition: all 0.3;
+    zoom: 100%;
+}
+.introduction{
+    flex-direction: column;
+}
+.intro-image{
+      margin-right: 665px;
+
+}
+.t-image{
+    height: 350px;
+    width: 400px;
+    
+    margin-right: 323px;
+    /* border-radius: 8%; */
+
+    /* margin-left: 240px; */ 
+  
+    /* margin-top: 10px; */
+
+}
+
+.content{
+    align-items: center;
+    justify-content: center;
+   display: column;
+   margin-top: 200px;
+   /* margin-left: 60px;  */
+}
+.tittle{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.introhead{
+    font-size: 28px;
+    color: rgb(2, 2, 2);
+    /* margin-bottom: 300px; */
+}
+.intropara{
+    font-size: 16px;
+}
+.dev{
+    border-radius: 50%;
+    height: 80px;
+    width: 70px;
+}
+    }
+   
